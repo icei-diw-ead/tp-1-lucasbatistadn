@@ -8,8 +8,7 @@ Matricula: 855439
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
-
+![Resultado da Inspeção](images/printT1DIW.png)
 
 
 ## Orientações sobre Linguagem MarkDown
